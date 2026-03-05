@@ -1,0 +1,114 @@
+[
+  {
+    "id": "frontend",
+    "label": "Frontend Development",
+    "description": "Desarrollo de interfaces modernas para aplicaciones web y móviles.",
+    "items": [
+      { "name": "React" },
+      { "name": "Next.js" },
+      { "name": "TypeScript" },
+      { "name": "JavaScript" },
+      { "name": "HTML" },
+      { "name": "CSS" },
+      { "name": "TailwindCSS" },
+      { "name": "Responsive Design" },
+      { "name": "Component Architecture" },
+      { "name": "UI Performance Optimization" }
+    ]
+  },
+  {
+    "id": "mobile",
+    "label": "Mobile Development",
+    "description": "Especialización en desarrollo de aplicaciones multiplataforma.",
+    "items": [
+      { "name": "React Native" },
+      { "name": "Expo" },
+      { "name": "Native Integrations" },
+      { "name": "Push Notifications" },
+      { "name": "Deep Linking" },
+      { "name": "App Performance Optimization" }
+    ]
+  },
+  {
+    "id": "backend",
+    "label": "Backend Development",
+    "description": "Diseño de lógica de negocio, APIs y arquitectura del servidor.",
+    "items": [
+      { "name": "Node.js" },
+      { "name": "NestJS" },
+      { "name": "REST API Design" },
+      { "name": "Authentication & Authorization" },
+      { "name": "Server-side Logic" },
+      { "name": "API Integrations" }
+    ]
+  },
+  {
+    "id": "databases",
+    "label": "Databases & Data Management",
+    "description": "Gestión de datos y persistencia.",
+    "items": [
+      { "name": "PostgreSQL" },
+      { "name": "Firebase" },
+      { "name": "Supabase" },
+      { "name": "Redis" },
+      { "name": "Data Modeling" },
+      { "name": "State Management" }
+    ]
+  },
+  {
+    "id": "devops",
+    "label": "DevOps & Deployment",
+    "description": "Infraestructura, despliegue y ciclo de vida del software.",
+    "items": [
+      { "name": "CI/CD Pipelines" },
+      { "name": "App Deployment" },
+      { "name": "Git" },
+      { "name": "GitHub" },
+      { "name": "Environment Configuration" },
+      { "name": "Build & Release Processes" }
+    ]
+  },
+  {
+    "id": "quality",
+    "label": "Quality & Testing",
+    "description": "Aseguramiento de calidad y estabilidad del software.",
+    "items": [
+      { "name": "Jest" },
+      { "name": "Testing" },
+      { "name": "Accessibility" }
+    ]
+  },
+  {
+    "id": "tools",
+    "label": "Development Tools & Methodologies",
+    "description": "Herramientas y metodologías de trabajo en equipos profesionales.",
+    "items": [
+      { "name": "Agile" },
+      { "name": "Scrum" },
+      { "name": "JIRA" },
+      { "name": "Android Studio" },
+      { "name": "Xcode" },
+      { "name": "VS Code" }
+    ]
+  },
+  {
+    "id": "soft",
+    "label": "Soft Skills",
+    "description": "Competencias transversales aplicadas al desarrollo.",
+    "items": [
+      { "name": "Problem Solving" },
+      { "name": "Decision Making Under Pressure" },
+      { "name": "Teamwork" },
+      { "name": "Continuous Learning" }
+    ]
+  },
+  {
+    "id": "languages",
+    "label": "Languages",
+    "description": "Idiomas.",
+    "items": [
+      { "name": "Spanish", "tag": "Native" },
+      { "name": "English", "tag": "Professional / Advanced" }
+    ]
+  }
+]

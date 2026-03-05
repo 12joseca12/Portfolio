@@ -1,0 +1,50 @@
+[
+  {
+    "id": "NAVIGATION_01",
+    "title": "INVENTORY",
+    "subtitle": "PROJECTS & ASSETS",
+    "variant": "blue",
+    "positionClass": "menu-icon--inventory",
+    "href": "/inventory"
+  },
+  {
+    "id": "NAVIGATION_02",
+    "title": "STACK",
+    "subtitle": "EXPERIENCE STATS",
+    "variant": "purple",
+    "positionClass": "menu-icon--skill",
+    "href": "/stack"
+  },
+  {
+    "id": "NAVIGATION_03",
+    "title": "ARMORY",
+    "subtitle": "TECH STACK / TOOLS",
+    "variant": "blue",
+    "positionClass": "menu-icon--armory",
+    "href": "/armory"
+  },
+  {
+    "id": "NAVIGATION_04",
+    "title": "COMMS",
+    "subtitle": "SOCIAL CHANNELS",
+    "variant": "purple",
+    "positionClass": "menu-icon--comms",
+    "href": "/contact"
+  },
+  {
+    "id": "NAVIGATION_05",
+    "title": "LOOT",
+    "subtitle": "DOWNLOAD CV",
+    "variant": "blue",
+    "positionClass": "menu-icon--loot",
+    "href": "/plans"
+  },
+  {
+    "id": "NAVIGATION_06",
+    "title": "BLOG",
+    "subtitle": "ARTICLES & POSTS",
+    "variant": "purple",
+    "positionClass": "menu-icon--center-right",
+    "href": "/blog"
+  }
+]
